@@ -1,1 +1,1 @@
-# tscmc-revenue-study
+# tsmc-revenue-study
